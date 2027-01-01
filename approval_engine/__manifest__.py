@@ -20,6 +20,7 @@ Add an approval step in front of any button, without writing code.
     "author": "Jawaher Amara",
     "website": "https://github.com/AJawaher/odoo-approval-engine",
     "license": "LGPL-3",
+    "images": ["static/description/banner.png"],
     "depends": ["mail"],
     "data": [
         "security/approval_security.xml",
