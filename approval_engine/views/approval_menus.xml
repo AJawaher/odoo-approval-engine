@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_approval_engine_root" name="Approval Flows" sequence="45"
+              web_icon="approval_engine,static/description/icon.png"/>
+
+    <menuitem id="menu_approval_to_approve" name="To Approve" parent="menu_approval_engine_root"
+              action="action_approval_request_to_approve" sequence="10"/>
+    <menuitem id="menu_approval_mine" name="My Requests" parent="menu_approval_engine_root"
+              action="action_approval_request_mine" sequence="20"/>
+    <menuitem id="menu_approval_all" name="All Requests" parent="menu_approval_engine_root"
+              action="action_approval_request_all" sequence="30" groups="group_approval_manager"/>
+
+    <menuitem id="menu_approval_config" name="Configuration" parent="menu_approval_engine_root"
+              sequence="90" groups="group_approval_manager"/>
+    <menuitem id="menu_approval_rules" name="Approval Rules" parent="menu_approval_config"
+              action="action_approval_rule" sequence="10"/>
+</odoo>

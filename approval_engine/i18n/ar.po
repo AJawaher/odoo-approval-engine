@@ -1,0 +1,1032 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* approval_engine
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-31 18:50+0000\n"
+"PO-Revision-Date: 2026-12-31 18:50+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_rule.py:0
+msgid ""
+"%(document)s is still waiting for approval (%(request)s, level: %(level)s)."
+msgstr ""
+"لا يزال %(document)s بانتظار الموافقة (%(request)s، المستوى: %(level)s)."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "%(document)s needs approval, but level '%(level)s' of rule '%(rule)s' has no available approver (an active internal user of the document's company, other than you). Ask an administrator to update the rule."
+msgstr "يحتاج %(document)s إلى موافقة، لكن المستوى \"%(level)s\" في القاعدة \"%(rule)s\" لا يحتوي على أي مُعتمِد متاح (مستخدم داخلي نشط في شركة المستند، غيرك). اطلب من أحد المديرين تحديث القاعدة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_rule.py:0
+msgid ""
+"%(document)s needs approval: request %(request)s was sent to %(approvers)s."
+msgstr ""
+"يحتاج %(document)s إلى موافقة: تم إرسال الطلب %(request)s إلى %(approvers)s."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "%(request)s is fully approved."
+msgstr "تمت الموافقة على الطلب %(request)s بالكامل."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid ""
+"%(request)s no longer matches the document, which changed since it was "
+"requested: a new approval is needed."
+msgstr ""
+"لم يعد الطلب %(request)s مطابقًا للمستند، إذ تم تعديله منذ تقديم الطلب: يلزم"
+" الحصول على موافقة جديدة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid ""
+"%(request)s was cancelled: the document went through without needing this "
+"approval."
+msgstr ""
+"تم إلغاء الطلب %(request)s: تمت معالجة المستند دون الحاجة إلى هذه الموافقة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "%(request)s was rejected by %(user)s: %(reason)s"
+msgstr "تم رفض الطلب %(request)s من قِبَل %(user)s: %(reason)s"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "%(user)s approved level '%(level)s'."
+msgstr "وافق %(user)s على المستوى \"%(level)s\"."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "%(user)s approved level '%(level)s'; waiting for the other approvers."
+msgstr ""
+"وافق %(user)s على المستوى \"%(level)s\"؛ بانتظار موافقة المُعتمِدين الآخرين."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_rule.py:0
+msgid ""
+"'%(method)s' cannot be guarded. Choose a public button method, such as "
+"action_confirm."
+msgstr ""
+"لا يمكن إخضاع \"%(method)s\" للموافقة. اختر دالة زر عامة، مثل "
+"action_confirm."
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "<b>Journal Entry / Invoice</b>: <code>action_post</code>"
+msgstr "<b>قيد اليومية / الفاتورة</b>: <code>action_post</code>"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "<b>Purchase Order</b>: <code>button_confirm</code>"
+msgstr "<b>أمر الشراء</b>: <code>button_confirm</code>"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "<b>Sales Order</b>: <code>action_confirm</code>"
+msgstr "<b>أمر البيع</b>: <code>action_confirm</code>"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "<b>Transfer</b>: <code>button_validate</code>"
+msgstr "<b>التحويل</b>: <code>button_validate</code>"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+msgid "<span class=\"o_stat_text\">Document</span>"
+msgstr "<span class=\"o_stat_text\">المستند</span>"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+msgid "<strong>Rejection Reason: </strong>"
+msgstr "<strong>سبب الرفض: </strong>"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_level__user_field_id
+msgid ""
+"A field of the document that holds a user, for example the salesperson."
+msgstr "حقل في المستند يحتوي على مستخدم، مثل مندوب المبيعات."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__active
+msgid "Active"
+msgstr "نشط"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: approval_engine
+#: model:res.groups,name:approval_engine.group_approval_manager
+msgid "Administrator"
+msgstr "المدير"
+
+#. module: approval_engine
+#: model:ir.actions.act_window,name:approval_engine.action_approval_request_all
+#: model:ir.ui.menu,name:approval_engine.menu_approval_all
+msgid "All Requests"
+msgstr "كافة الطلبات"
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_level__approval_mode__all
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request_line__approval_mode__all
+msgid "All approvers"
+msgstr "كافة المُعتمِدين"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__allow_self_approval
+msgid "Allow Self Approval"
+msgstr "السماح بالموافقة الذاتية"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_rule__allow_self_approval
+msgid ""
+"Allow the requester to approve their own request when they are also an "
+"approver."
+msgstr ""
+"السماح لمقدم الطلب بالموافقة على طلبه الخاص عندما يكون أيضًا أحد "
+"المُعتمِدين."
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_level__approval_mode__any
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request_line__approval_mode__any
+msgid "Any approver"
+msgstr "أي مُعتمِد"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_level__approval_mode
+msgid ""
+"Any approver: the first approval validates the level. All approvers: every "
+"approver of the level must approve."
+msgstr ""
+"أي مُعتمِد: أول موافقة تعتمد المستوى. كافة المُعتمِدين: يجب أن يوافق كل "
+"مُعتمِد في المستوى."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__domain
+msgid "Applies To"
+msgstr "ينطبق على"
+
+#. module: approval_engine
+#: model:ir.ui.menu,name:approval_engine.menu_approval_engine_root
+#: model:res.groups.privilege,name:approval_engine.res_groups_privilege_approval_engine
+msgid "Approval Flows"
+msgstr "مسارات الموافقة"
+
+#. module: approval_engine
+#: model:ir.model,name:approval_engine.model_approval_engine_level
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "Approval Level"
+msgstr "مستوى الموافقة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__level_ids
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "Approval Levels"
+msgstr "مستويات الموافقة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__approval_mode
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__approval_mode
+msgid "Approval Mode"
+msgstr "وضع الموافقة"
+
+#. module: approval_engine
+#: model:ir.model,name:approval_engine.model_approval_engine_request
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+msgid "Approval Request"
+msgstr "طلب موافقة"
+
+#. module: approval_engine
+#: model:ir.model,name:approval_engine.model_approval_engine_request_line
+msgid "Approval Request Level"
+msgstr "مستوى طلب الموافقة"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_list
+msgid "Approval Requests"
+msgstr "طلبات الموافقة"
+
+#. module: approval_engine
+#: model:ir.model,name:approval_engine.model_approval_engine_rule
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "Approval Rule"
+msgstr "قاعدة الموافقة"
+
+#. module: approval_engine
+#: model:ir.actions.act_window,name:approval_engine.action_approval_rule
+#: model:ir.ui.menu,name:approval_engine.menu_approval_rules
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_list
+msgid "Approval Rules"
+msgstr "قواعد الموافقة"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "Approval request %s was cancelled."
+msgstr "تم إلغاء طلب الموافقة %s."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "Approval requested: %(request)s (%(rule)s)."
+msgstr "تم طلب الموافقة: %(request)s (%(rule)s)."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_rule.py:0
+msgid "Approval required"
+msgstr "الموافقة مطلوبة"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+msgid "Approve"
+msgstr "موافقة"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "Approve %(document)s (%(level)s)"
+msgstr "الموافقة على %(document)s (%(level)s)"
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request__state__approved
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request_line__state__approved
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_search
+msgid "Approved"
+msgstr "تمت الموافقة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__approved_by_ids
+msgid "Approved By"
+msgstr "تمت الموافقة من قِبَل"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid ""
+"Approved, but running the button automatically failed: %(error)s. The "
+"requester can click the button again."
+msgstr ""
+"تمت الموافقة، لكن فشل تشغيل الزر تلقائيًا: %(error)s. يمكن لمقدم الطلب الضغط"
+" على الزر مجددًا."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid ""
+"Approved, but the document changed in the meantime and needs a new approval."
+msgstr ""
+"تمت الموافقة، لكن تم تعديل المستند في هذه الأثناء ويحتاج إلى موافقة جديدة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid ""
+"Approved. The button opens a dialog that needs an answer: the requester can "
+"finish it from the document."
+msgstr ""
+"تمت الموافقة. يفتح الزر نافذة حوار تتطلب إجابة: يمكن لمقدم الطلب إكمالها من "
+"المستند."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__approver_type
+msgid "Approver Type"
+msgstr "نوع المُعتمِد"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__approver_ids
+msgid "Approvers"
+msgstr "المُعتمِدين"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_search
+msgid "Archived"
+msgstr "مؤرشف"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__can_review
+msgid "Can Review"
+msgstr "يمكن المراجعة"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+msgid "Cancel Request"
+msgstr "إلغاء الطلب"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+msgid "Cancel this approval request?"
+msgstr "هل تريد إلغاء طلب الموافقة هذا؟"
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request__state__cancelled
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request_line__state__cancelled
+msgid "Cancelled"
+msgstr "تم الإلغاء"
+
+#. module: approval_engine
+#: model_terms:ir.actions.act_window,help:approval_engine.action_approval_rule
+msgid ""
+"Choose a document type and the button that needs approval, then define who "
+"approves, level by level."
+msgstr ""
+"اختر نوع المستند والزر الذي يحتاج إلى موافقة، ثم حدد من يوافق، مستوى تلو "
+"الآخر."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__comment
+msgid "Comment"
+msgstr "تعليق"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "Common buttons:"
+msgstr "الأزرار الشائعة:"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__company_id
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__company_id
+msgid "Company"
+msgstr "الشركة"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "Condition"
+msgstr "الشرط"
+
+#. module: approval_engine
+#: model:ir.ui.menu,name:approval_engine.menu_approval_config
+msgid "Configuration"
+msgstr "التهيئة"
+
+#. module: approval_engine
+#: model_terms:ir.actions.act_window,help:approval_engine.action_approval_rule
+msgid "Create your first approval rule"
+msgstr "أنشئ أول قاعدة موافقة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__create_uid
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_reject_wizard__create_uid
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__create_uid
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__create_uid
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__create_date
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_reject_wizard__create_date
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__create_date
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__create_date
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__current_approver_ids
+msgid "Current Approvers"
+msgstr "المُعتمِدون الحاليون"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__current_line_id
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_list
+msgid "Current Level"
+msgstr "المستوى الحالي"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__decided_by
+msgid "Decided By"
+msgstr "صاحب القرار"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__date_done
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__decision_date
+msgid "Decision Date"
+msgstr "تاريخ القرار"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_reject_wizard_view_form
+msgid "Discard"
+msgstr "إهمال"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__display_name
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_reject_wizard__display_name
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__display_name
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__display_name
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__res_name
+msgid "Document"
+msgstr "المستند"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__res_id
+msgid "Document ID"
+msgstr "معرف المستند"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__res_model
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__model_id
+msgid "Document Model"
+msgstr "نموذج المستند"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__executed
+msgid "Executed"
+msgstr "تم التنفيذ"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_follower_ids
+msgid "Followers"
+msgstr "المتابعين"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعين (الشركاء)"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "أيقونة من Font awesome مثال: fa-tasks"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__group_id
+msgid "Group"
+msgstr "المجموعة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__method_name
+msgid "Guarded Button"
+msgstr "الزر الخاضع للموافقة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__id
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_reject_wizard__id
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__id
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__id
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__id
+msgid "ID"
+msgstr "المُعرف"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_exception_icon
+msgid "Icon"
+msgstr "الأيقونة"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "الأيقونة للإشارة إلى النشاط المستثنى."
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا كان محددًا، فهناك رسائل جديدة عليك رؤيتها."
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا كان محددًا، فقد حدث خطأ في تسليم بعض الرسائل."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_is_follower
+msgid "Is Follower"
+msgstr "متابع"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__is_requester
+msgid "Is Requester"
+msgstr "هو مقدم الطلب"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__write_uid
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_reject_wizard__write_uid
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__write_uid
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__write_uid
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__write_date
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_reject_wizard__write_date
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__write_date
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__write_date
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_rule__company_id
+msgid "Leave empty to apply the rule to every company."
+msgstr "اتركه فارغًا لتطبيق القاعدة على كافة الشركات."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__name
+msgid "Level"
+msgstr "المستوى"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_level.py:0
+msgid "Level '%s': select a group."
+msgstr "المستوى \"%s\": اختر مجموعة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_level.py:0
+msgid "Level '%s': select a user field of the document model."
+msgstr "المستوى \"%s\": اختر حقل مستخدم من نموذج المستند."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_level.py:0
+msgid "Level '%s': select at least one user."
+msgstr "المستوى \"%s\": اختر مستخدمًا واحدًا على الأقل."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__level_name
+msgid "Level Name When Requested"
+msgstr "اسم المستوى عند تقديم الطلب"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__level_id
+msgid "Level Template"
+msgstr "قالب المستوى"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__line_ids
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_list
+msgid "Levels"
+msgstr "المستويات"
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_level__approver_type__group
+msgid "Members of a group"
+msgstr "أعضاء مجموعة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسائل"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_search
+msgid "Model"
+msgstr "النموذج"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__model_name
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__model_name
+msgid "Model Name"
+msgstr "اسم النموذج"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطاتي"
+
+#. module: approval_engine
+#: model:ir.actions.act_window,name:approval_engine.action_approval_request_mine
+#: model:ir.ui.menu,name:approval_engine.menu_approval_mine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_search
+msgid "My Requests"
+msgstr "طلباتي"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__name
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__name
+msgid "Name"
+msgstr "الاسم"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: approval_engine
+#: model_terms:ir.actions.act_window,help:approval_engine.action_approval_request_mine
+msgid "No approval request yet"
+msgstr "لا توجد طلبات موافقة بعد"
+
+#. module: approval_engine
+#: model_terms:ir.actions.act_window,help:approval_engine.action_approval_request_to_approve
+msgid "Nothing to approve"
+msgstr "لا شيء بانتظار موافقتك"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب اتخاذ إجراء"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل الحادث بها خطأ في التسليم"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_rule__domain
+msgid "Only documents matching this filter need approval."
+msgstr "المستندات المطابقة لعامل التصفية هذا فقط هي التي تحتاج إلى موافقة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "Only pending requests can be cancelled."
+msgstr "يمكن إلغاء الطلبات قيد الانتظار فقط."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "Only the requester or an approval manager can cancel %s."
+msgstr "يمكن لمقدم الطلب أو لمدير الموافقات فقط إلغاء %s."
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "Options"
+msgstr "الخيارات"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_search
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_reject_wizard__reason
+msgid "Reason"
+msgstr "السبب"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__name
+msgid "Reference"
+msgstr "الرقم المرجعي"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_reject_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+msgid "Reject"
+msgstr "رفض"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "Reject %s"
+msgstr "رفض %s"
+
+#. module: approval_engine
+#: model:ir.model,name:approval_engine.model_approval_engine_reject_wizard
+msgid "Reject an Approval Request"
+msgstr "رفض طلب موافقة"
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request__state__rejected
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request_line__state__rejected
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_search
+msgid "Rejected"
+msgstr "تم الرفض"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__reject_reason
+msgid "Rejection Reason"
+msgstr "سبب الرفض"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_reject_wizard__request_id
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__request_id
+msgid "Request"
+msgstr "طلب"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "Request %s is not waiting for approval."
+msgstr "الطلب %s ليس بانتظار الموافقة."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__request_count
+msgid "Request Count"
+msgstr "عدد الطلبات"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__requested_by
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_search
+msgid "Requested By"
+msgstr "مقدم الطلب"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_list
+msgid "Requested On"
+msgstr "تاريخ الطلب"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__request_ids
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "Requests"
+msgstr "الطلبات"
+
+#. module: approval_engine
+#: model_terms:ir.actions.act_window,help:approval_engine.action_approval_request_to_approve
+msgid "Requests waiting for your decision appear here, and as activities."
+msgstr "تظهر هنا الطلبات التي تنتظر قرارك، وكذلك في صورة أنشطة."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__domain
+msgid "Required When"
+msgstr "مطلوب عندما"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__rule_id
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__rule_id
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_search
+msgid "Rule"
+msgstr "القاعدة"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_rule.py:0
+msgid ""
+"Rules that already have approval requests cannot be deleted: archive them "
+"instead."
+msgstr ""
+"لا يمكن حذف القواعد التي لديها طلبات موافقة بالفعل: قم بأرشفتها بدلًا من "
+"ذلك."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__auto_execute
+msgid "Run the Button After Approval"
+msgstr "تشغيل الزر بعد الموافقة"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__sequence
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__sequence
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_rule__sequence
+msgid "Sequence"
+msgstr "تسلسل"
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_level__approver_type__users
+msgid "Specific users"
+msgstr "مستخدمون معينون"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request__state
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_request_line__state
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_search
+msgid "Status"
+msgstr "الحالة"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الأنشطة المعتمدة على الحالة\n"
+"المتأخرة: تاريخ الاستحقاق مر\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"المخطط: الأنشطة المستقبلية."
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_rule__method_name
+msgid ""
+"Technical name of the button method that needs approval, for example "
+"action_confirm (sales order), button_confirm (purchase order) or action_post"
+" (invoice). Enable developer mode and hover a button to see it."
+msgstr ""
+"الاسم التقني لدالة الزر التي تحتاج إلى موافقة، مثل action_confirm (أمر "
+"البيع) أو button_confirm (أمر الشراء) أو action_post (الفاتورة). فعّل وضع "
+"المطوِّر ومرّر المؤشر فوق الزر لرؤيته."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_level.py:0
+msgid "The condition of level '%(level)s' is not valid: %(error)s"
+msgstr "شرط المستوى \"%(level)s\" غير صالح: %(error)s"
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_rule.py:0
+msgid "The filter of rule '%(rule)s' is not valid: %(error)s"
+msgstr "عامل تصفية القاعدة \"%(rule)s\" غير صالح: %(error)s"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__executed
+msgid ""
+"The guarded button was run after this approval. An approval is valid for one"
+" run."
+msgstr ""
+"تم تشغيل الزر الخاضع للموافقة بعد هذه الموافقة. الموافقة صالحة لمرة تشغيل "
+"واحدة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_rule.py:0
+msgid "The model %(model)s cannot be guarded."
+msgstr "لا يمكن إخضاع النموذج %(model)s للموافقة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_rule.py:0
+msgid "The model %(model)s has no method named '%(method)s'."
+msgstr "لا يحتوي النموذج %(model)s على دالة باسم \"%(method)s\"."
+
+#. module: approval_engine
+#: model:ir.model.constraint,message:approval_engine.constraint_approval_engine_request_one_open_request
+msgid "This document already has a pending approval request for this rule."
+msgstr "يوجد بالفعل طلب موافقة قيد الانتظار لهذا المستند بموجب هذه القاعدة."
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_level__domain
+msgid ""
+"This level is only required for documents matching this filter, for example "
+"an amount above a threshold."
+msgstr ""
+"هذا المستوى مطلوب فقط للمستندات المطابقة لعامل التصفية هذا، مثل مبلغ يتجاوز "
+"حدًا معينًا."
+
+#. module: approval_engine
+#: model:ir.actions.act_window,name:approval_engine.action_approval_request_to_approve
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request__state__pending
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request_line__state__pending
+#: model:ir.ui.menu,name:approval_engine.menu_approval_to_approve
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_request_view_search
+msgid "To Approve"
+msgstr "بانتظار الموافقة"
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط المستثنى في السجل."
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__user_field_id
+msgid "User Field"
+msgstr "حقل المستخدم"
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_level__approver_type__field
+msgid "User on the document"
+msgstr "مستخدم في المستند"
+
+#. module: approval_engine
+#: model:ir.model.fields,field_description:approval_engine.field_approval_engine_level__user_ids
+msgid "Users"
+msgstr "المستخدمون"
+
+#. module: approval_engine
+#: model:ir.model.fields.selection,name:approval_engine.selection__approval_engine_request_line__state__waiting
+msgid "Waiting"
+msgstr "قيد الانتظار"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "What needs approval"
+msgstr "ما يحتاج إلى موافقة"
+
+#. module: approval_engine
+#: model_terms:ir.actions.act_window,help:approval_engine.action_approval_request_mine
+msgid "When a button you click needs approval, the request appears here."
+msgstr "عندما يحتاج زر تضغط عليه إلى موافقة، يظهر الطلب هنا."
+
+#. module: approval_engine
+#: model:ir.model.fields,help:approval_engine.field_approval_engine_rule__auto_execute
+msgid ""
+"When the last level approves, run the button automatically on behalf of the "
+"requester. Otherwise the requester clicks it again."
+msgstr ""
+"عند موافقة المستوى الأخير، يتم تشغيل الزر تلقائيًا نيابةً عن مقدم الطلب. "
+"وإلا، يضغط مقدم الطلب عليه مجددًا."
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_reject_wizard_view_form
+msgid "Why is this request rejected? The requester will see this message."
+msgstr "لماذا تم رفض هذا الطلب؟ سيرى مقدم الطلب هذه الرسالة."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "You already approved level '%s'."
+msgstr "لقد وافقت بالفعل على المستوى \"%s\"."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "You are not an approver of level '%(level)s' of request %(request)s."
+msgstr "لست مُعتمِدًا للمستوى \"%(level)s\" في الطلب %(request)s."
+
+#. module: approval_engine
+#. odoo-python
+#: code:addons/approval_engine/models/approval_request.py:0
+msgid "You cannot approve your own request %s."
+msgstr "لا يمكنك الموافقة على طلبك الخاص %s."
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "e.g. Large sales orders"
+msgstr "مثال: أوامر البيع الكبيرة"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "e.g. Sales manager"
+msgstr "مثال: مدير المبيعات"
+
+#. module: approval_engine
+#: model_terms:ir.ui.view,arch_db:approval_engine.approval_rule_view_form
+msgid "e.g. action_confirm"
+msgstr "مثال: action_confirm"

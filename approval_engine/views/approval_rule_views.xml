@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="approval_rule_view_list" model="ir.ui.view">
+        <field name="name">approval.engine.rule.list</field>
+        <field name="model">approval.engine.rule</field>
+        <field name="arch" type="xml">
+            <list string="Approval Rules">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="model_id"/>
+                <field name="method_name"/>
+                <field name="level_ids" widget="many2many_tags" string="Levels"/>
+                <field name="company_id" groups="base.group_multi_company" optional="show"/>
+                <field name="active" column_invisible="1"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="approval_rule_view_form" model="ir.ui.view">
+        <field name="name">approval.engine.rule.form</field>
+        <field name="model">approval.engine.rule</field>
+        <field name="arch" type="xml">
+            <form string="Approval Rule">
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_view_requests" type="object" class="oe_stat_button" icon="fa-check-square-o">
+                            <field name="request_count" widget="statinfo" string="Requests"/>
+                        </button>
+                    </div>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1><field name="name" placeholder="e.g. Large sales orders"/></h1>
+                    </div>
+                    <group>
+                        <group string="What needs approval">
+                            <field name="model_id" options="{'no_create': True}"/>
+                            <field name="model_name" invisible="1"/>
+                            <field name="method_name" placeholder="e.g. action_confirm"/>
+                            <field name="domain" widget="domain" options="{'model': 'model_name', 'in_dialog': True}" invisible="not model_name"/>
+                        </group>
+                        <group string="Options">
+                            <field name="auto_execute"/>
+                            <field name="allow_self_approval"/>
+                            <field name="company_id" groups="base.group_multi_company" options="{'no_create': True}"/>
+                            <field name="active" invisible="1"/>
+                        </group>
+                    </group>
+                    <div class="alert alert-info" role="alert" invisible="model_name">
+                        <p class="mb-1">Common buttons:</p>
+                        <ul class="mb-0">
+                            <li><b>Sales Order</b>: <code>action_confirm</code></li>
+                            <li><b>Purchase Order</b>: <code>button_confirm</code></li>
+                            <li><b>Journal Entry / Invoice</b>: <code>action_post</code></li>
+                            <li><b>Transfer</b>: <code>button_validate</code></li>
+                        </ul>
+                    </div>
+                    <notebook>
+                        <page string="Approval Levels" name="levels">
+                            <field name="level_ids">
+                                <list>
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="name"/>
+                                    <field name="approver_type"/>
+                                    <field name="user_ids" widget="many2many_avatar_user" optional="show"/>
+                                    <field name="group_id" optional="show"/>
+                                    <field name="user_field_id" optional="hide"/>
+                                    <field name="approval_mode"/>
+                                    <field name="domain" string="Condition" optional="hide"/>
+                                </list>
+                                <form string="Approval Level">
+                                    <group>
+                                        <group>
+                                            <field name="name" placeholder="e.g. Sales manager"/>
+                                            <field name="model_name" invisible="1"/>
+                                            <field name="approver_type" widget="radio"/>
+                                            <field name="user_ids" widget="many2many_avatar_user"
+                                                   invisible="approver_type != 'users'" required="approver_type == 'users'"/>
+                                            <field name="group_id" invisible="approver_type != 'group'"
+                                                   required="approver_type == 'group'" options="{'no_create': True}"/>
+                                            <field name="user_field_id" invisible="approver_type != 'field'"
+                                                   required="approver_type == 'field'" options="{'no_create': True}"/>
+                                        </group>
+                                        <group>
+                                            <field name="approval_mode" widget="radio"/>
+                                            <field name="domain" widget="domain" options="{'model': 'model_name', 'in_dialog': True}"/>
+                                        </group>
+                                    </group>
+                                </form>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="approval_rule_view_search" model="ir.ui.view">
+        <field name="name">approval.engine.rule.search</field>
+        <field name="model">approval.engine.rule</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="model_id"/>
+                <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+                <group>
+                    <filter name="group_model" string="Model" context="{'group_by': 'model_id'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_approval_rule" model="ir.actions.act_window">
+        <field name="name">Approval Rules</field>
+        <field name="res_model">approval.engine.rule</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Create your first approval rule</p>
+            <p>Choose a document type and the button that needs approval, then define who approves, level by level.</p>
+        </field>
+    </record>
+</odoo>

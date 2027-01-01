@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="approval_reject_wizard_view_form" model="ir.ui.view">
+        <field name="name">approval.engine.reject.wizard.form</field>
+        <field name="model">approval.engine.reject.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Reject">
+                <field name="request_id" invisible="1"/>
+                <field name="reason" placeholder="Why is this request rejected? The requester will see this message."/>
+                <footer>
+                    <button name="action_reject" type="object" string="Reject" class="btn-danger" data-hotkey="q"/>
+                    <button string="Discard" special="cancel" class="btn-secondary" data-hotkey="x"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+</odoo>

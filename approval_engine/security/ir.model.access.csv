@@ -1,0 +1,10 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_rule_user,approval.engine.rule user,model_approval_engine_rule,base.group_user,1,0,0,0
+access_rule_manager,approval.engine.rule manager,model_approval_engine_rule,group_approval_manager,1,1,1,1
+access_level_user,approval.engine.level user,model_approval_engine_level,base.group_user,1,0,0,0
+access_level_manager,approval.engine.level manager,model_approval_engine_level,group_approval_manager,1,1,1,1
+access_request_user,approval.engine.request user,model_approval_engine_request,base.group_user,1,0,0,0
+access_request_manager,approval.engine.request manager,model_approval_engine_request,group_approval_manager,1,1,0,0
+access_request_line_user,approval.engine.request.line user,model_approval_engine_request_line,base.group_user,1,0,0,0
+access_request_line_manager,approval.engine.request.line manager,model_approval_engine_request_line,group_approval_manager,1,1,0,0
+access_reject_wizard_user,approval.engine.reject.wizard user,model_approval_engine_reject_wizard,base.group_user,1,1,1,0
