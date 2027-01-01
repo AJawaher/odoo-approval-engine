@@ -226,7 +226,7 @@ The module ships with French (`i18n/fr.po`) and Arabic (`i18n/ar.po`) translatio
 
 ## Author
 
-**Jawaher Amara**, Senior Odoo Developer. [github.com/AJawaher](https://github.com/AJawaher)
+**Jawaher Amara**, Senior Odoo Developer: [LinkedIn](https://www.linkedin.com/in/jawaher-amara) · [GitHub](https://github.com/AJawaher). Open to Odoo development and consulting work.
 
 ## License
 
