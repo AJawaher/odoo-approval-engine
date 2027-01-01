@@ -13,6 +13,7 @@ The module (`approval_engine`) depends only on `mail`, so it can guard any model
 - [Features](#features)
 - [How it works](#how-it-works)
 - [Walkthrough](#walkthrough)
+- [Training videos and user guide](#training-videos-and-user-guide)
 - [Configuration examples](#configuration-examples)
 - [Security design](#security-design)
 - [Installation](#installation)
@@ -122,6 +123,20 @@ When the Finance Director approves, the request is fully approved, and **Confirm
 ![Sales order chatter after approval: approval requested, fully approved, then the quotation confirmed by the requester](approval_engine/static/description/screenshots/07-order-chatter-after-approval.png)
 
 If the automatic run fails, for example because of a missing mandatory field, the approval is kept and the error is posted on the request, so the requester can fix the document and click the button again.
+
+## Training videos and user guide
+
+Short videos with an English voice-over and subtitles, and a user guide, attached to the
+[19.0.1.0 release](https://github.com/AJawaher/odoo-approval-engine/releases/tag/v19.0.1.0):
+
+| Video | Length | What it shows |
+|---|---|---|
+| [1. Configure a rule](https://github.com/AJawaher/odoo-approval-engine/releases/download/v19.0.1.0/01-configure-rule.mp4) | 1:58 | A two-level rule on Sales Order / Confirm for totals over 10,000 |
+| [2. Request on Confirm](https://github.com/AJawaher/odoo-approval-engine/releases/download/v19.0.1.0/02-request-on-confirm.mp4) | 1:04 | Confirm creates an approval request instead; the order stays a quotation |
+| [3. Approve the levels](https://github.com/AJawaher/odoo-approval-engine/releases/download/v19.0.1.0/03-approve-levels.mp4) | 1:28 | Both approvers approve and the order is confirmed automatically |
+| [4. Reject with a reason](https://github.com/AJawaher/odoo-approval-engine/releases/download/v19.0.1.0/04-reject-with-reason.mp4) | 1:08 | A rejection with a required reason, shown to the requester |
+
+**User guide (PDF, 26 pages):** [approval-engine-user-guide.pdf](https://github.com/AJawaher/odoo-approval-engine/releases/download/v19.0.1.0/approval-engine-user-guide.pdf)
 
 ## Configuration examples
 
