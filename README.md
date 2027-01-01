@@ -6,7 +6,7 @@
 
 A no-code, multi-level approval engine for Odoo 19. An administrator chooses a document model and one of its buttons. For example, **Confirm** on sales orders (`sale.order` / `action_confirm`), purchase orders (`purchase.order` / `button_confirm`) or invoices (`account.move` / `action_post`). When a user clicks that button on a document that matches the rule, Odoo creates an approval request instead of running the button. Once the last level approves, the button runs automatically on behalf of the requester.
 
-The module (`approval_engine`) depends only on `mail`, so it can guard any model.
+The module (`aj_approval_engine`) depends only on `mail`, so it can guard any model.
 
 ## Contents
 
@@ -82,7 +82,7 @@ The users and partners are fictitious demo data. **Red** marks what this module 
 
 Go to **Approval Flows › Configuration › Approval Rules** (available to the **Administrator** role of **Approval Flows**). Fill in **Document Model**, **Guarded Button** and the **Applies To** filter (1), then add the levels in the **Approval Levels** tab (2). Each level has an **Approver Type**, an **Approval Mode** and an optional condition. In the screenshot, the level condition is shown in the optional **Condition** column.
 
-![Approval rule form "Large sales orders" on Sales Order / action_confirm, with an amount filter and two approval levels](approval_engine/static/description/screenshots/01-rule-form.png)
+![Approval rule form "Large sales orders" on Sales Order / action_confirm, with an amount filter and two approval levels](aj_approval_engine/static/description/screenshots/01-rule-form.png)
 
 To find a button's technical name, turn on developer mode and hover over the button. When no model is selected yet, the form lists the common buttons.
 
@@ -90,37 +90,37 @@ To find a button's technical name, turn on developer mode and hover over the but
 
 A salesperson clicks **Confirm** (1) on a quotation of 68,400. The order stays a quotation, and an **Approval required** notification (2) shows the request reference and who it was sent to. The order's chatter records *Approval requested: APR/2026/0005 (Large sales orders)*. If someone clicks again while the request is pending, Odoo shows that the order is still waiting, at which level, and creates no duplicate.
 
-![Sales quotation after clicking Confirm: an "Approval required" notification and the request logged in the chatter](approval_engine/static/description/screenshots/02-confirm-approval-required.png)
+![Sales quotation after clicking Confirm: an "Approval required" notification and the request logged in the chatter](aj_approval_engine/static/description/screenshots/02-confirm-approval-required.png)
 
 ### 3. Approvers see what is waiting for them
 
 **Approval Flows › To Approve** lists the pending requests where the current user is a current approver (filter **To Approve**, 1). **My Requests** lists the user's own requests. **All Requests** is reserved for administrators.
 
-![To Approve list of the Sales Manager: five pending requests on sales orders, with their current level and approvers](approval_engine/static/description/screenshots/03-to-approve-list.png)
+![To Approve list of the Sales Manager: five pending requests on sales orders, with their current level and approvers](aj_approval_engine/static/description/screenshots/03-to-approve-list.png)
 
 ### 4. The request and its levels
 
 The request shows the document, the rule, the requester, the current level and the current approvers. Only a current approver sees **Approve** and **Reject** (1). The **Levels** tab (2) shows the progress of each level. Here the Sales Manager has approved, and the order needs the Finance Director because it is above 50,000. **Document** (3) opens the sales order.
 
-![Approval request APR/2026/0005 seen by the Finance Director: Approve and Reject buttons, level 1 approved, level 2 to approve](approval_engine/static/description/screenshots/04-request-form-levels.png)
+![Approval request APR/2026/0005 seen by the Finance Director: Approve and Reject buttons, level 1 approved, level 2 to approve](aj_approval_engine/static/description/screenshots/04-request-form-levels.png)
 
 ### 5. Approvers are notified through activities
 
 Each approver of the current level gets a To-Do activity on the request (1), which also appears in the activity menu (2). When the approver approves, the activity is marked as done. When the level completes, or the request is rejected or cancelled, the remaining activities are removed. Then the next level's approvers get their activities.
 
-![Planned activity "Approve S00026 (Finance Director)" for the approver, and the activity counter in the top bar](approval_engine/static/description/screenshots/05-approver-activity.png)
+![Planned activity "Approve S00026 (Finance Director)" for the approver, and the activity counter in the top bar](aj_approval_engine/static/description/screenshots/05-approver-activity.png)
 
 ### 6. Reject with a reason
 
 **Reject** opens a dialog where the reason is required. The request becomes **Rejected**, the remaining levels are cancelled, and the reason is posted on the request (the requester is notified) and on the document's chatter. The requester can fix the document and click the button again, which creates a new request. The requester can also withdraw a pending request with **Cancel Request**.
 
-![Reject dialog for request APR/2026/0002 with a mandatory reason](approval_engine/static/description/screenshots/06-reject-dialog.png)
+![Reject dialog for request APR/2026/0002 with a mandatory reason](aj_approval_engine/static/description/screenshots/06-reject-dialog.png)
 
 ### 7. Final approval runs the button
 
 When the Finance Director approves, the request is fully approved, and **Confirm** runs automatically as the salesperson who asked. The order's chatter shows the approval trail (1), followed by *Quotation confirmed* (status **Quotation → Sales Order**) under the requester's name.
 
-![Sales order chatter after approval: approval requested, fully approved, then the quotation confirmed by the requester](approval_engine/static/description/screenshots/07-order-chatter-after-approval.png)
+![Sales order chatter after approval: approval requested, fully approved, then the quotation confirmed by the requester](aj_approval_engine/static/description/screenshots/07-order-chatter-after-approval.png)
 
 If the automatic run fails, for example because of a missing mandatory field, the approval is kept and the error is posted on the request, so the requester can fix the document and click the button again.
 
@@ -175,11 +175,11 @@ Filters can use `uid`, `user`, `datetime`, `relativedelta` and `context_today()`
 ## Installation
 
 1. Requirements: Odoo **19.0** (Community or Enterprise). The module needs no extra Python package and no system dependency, only the `mail` module.
-2. Clone this repository and add its root folder to your `addons_path`, or copy the `approval_engine` folder into an existing addons folder.
+2. Clone this repository and add its root folder to your `addons_path`, or copy the `aj_approval_engine` folder into an existing addons folder.
 3. Restart Odoo, update the apps list, and install **Approval Engine**, or install it from the command line:
 
    ```bash
-   odoo-bin -c <config> -d <db> -i approval_engine
+   odoo-bin -c <config> -d <db> -i aj_approval_engine
    ```
 
 4. Give the **Administrator** role of **Approval Flows** (**Settings › Users**, *Productivity* section) to the users who configure rules. The default administrator gets it at installation.
@@ -189,19 +189,19 @@ The guarded models come from their own modules (for example `sale`, `purchase`, 
 
 ## Running the tests
 
-The module has 95 tests (`approval_engine/tests/`, tagged `post_install`) covering the workflow, security and multi-company rules, the method patching, the UI actions and regressions, with 100% line coverage. They guard `res.partner` / `action_archive`, which exists in every database, so the tests need no other application.
+The module has 95 tests (`aj_approval_engine/tests/`, tagged `post_install`) covering the workflow, security and multi-company rules, the method patching, the UI actions and regressions, with 100% line coverage. They guard `res.partner` / `action_archive`, which exists in every database, so the tests need no other application.
 
 ```bash
-odoo-bin -d <db> -i approval_engine --test-tags /approval_engine --stop-after-init
+odoo-bin -d <db> -i aj_approval_engine --test-tags /aj_approval_engine --stop-after-init
 ```
 
 GitHub Actions ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs `ruff check` and the same test suite against Odoo 19.0 and PostgreSQL 16 on every push and pull request.
 
 ## Translations
 
-The module ships with French (`i18n/fr.po`) and Arabic (`i18n/ar.po`) translations, plus the template `i18n/approval_engine.pot`. Rule and level names are translatable fields, so each user reads them in their own language. Activity titles are written in each approver's language when the activity is created.
+The module ships with French (`i18n/fr.po`) and Arabic (`i18n/ar.po`) translations, plus the template `i18n/aj_approval_engine.pot`. Rule and level names are translatable fields, so each user reads them in their own language. Activity titles are written in each approver's language when the activity is created.
 
-![Approval request in Arabic with right-to-left layout: Approve and Reject buttons, translated rule and level names, levels tab](approval_engine/static/description/screenshots/08-arabic-rtl-request.png)
+![Approval request in Arabic with right-to-left layout: Approve and Reject buttons, translated rule and level names, levels tab](aj_approval_engine/static/description/screenshots/08-arabic-rtl-request.png)
 
 ## Technical details
 
@@ -214,7 +214,7 @@ The module ships with French (`i18n/fr.po`) and Arabic (`i18n/ar.po`) translatio
 | `approval.engine.reject.wizard` | transient | Asks for the rejection reason. |
 
 - **Menus:** **Approval Flows** › **To Approve**, **My Requests**, **All Requests** (administrators), **Configuration › Approval Rules** (administrators).
-- **Security:** group `approval_engine.group_approval_manager` (**Administrator**, under the **Approval Flows** privilege); access rules in `security/ir.model.access.csv`; record rules and multi-company rules in `security/approval_security.xml`.
+- **Security:** group `aj_approval_engine.group_approval_manager` (**Administrator**, under the **Approval Flows** privilege); access rules in `security/ir.model.access.csv`; record rules and multi-company rules in `security/approval_security.xml`.
 - **Sequence:** requests are numbered `APR/<year>/0001`, `APR/<year>/0002`, and so on.
 - **Notifications:** To-Do activities (`mail.mail_activity_data_todo`) for approvers. The requester follows the request and gets a message on full approval and on rejection. Each step is logged as a note on the document.
 - **No controllers, no reports, no scheduled actions.** The module does not change any existing view.

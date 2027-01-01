@@ -18,7 +18,7 @@ class ApprovalEngineCase(TransactionCase):
         cls.outsider = new_test_user(cls.env, login="aet_outsider",
                                      groups="base.group_user,base.group_partner_manager")
         cls.manager = new_test_user(cls.env, login="aet_manager",
-                                    groups="base.group_user,approval_engine.group_approval_manager")
+                                    groups="base.group_user,aj_approval_engine.group_approval_manager")
         cls.partner_model = cls.env["ir.model"]._get("res.partner")
         cls.rule = cls.env["approval.engine.rule"].create({
             "name": "Archive companies",

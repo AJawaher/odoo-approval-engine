@@ -209,7 +209,7 @@ class ApprovalRequest(models.Model):
             if request.state != "pending":
                 raise UserError(_("Only pending requests can be cancelled."))
             if request.requested_by != self.env.user and not self.env.user.has_group(
-                    "approval_engine.group_approval_manager"):
+                    "aj_approval_engine.group_approval_manager"):
                 raise UserError(_("Only the requester or an approval manager can cancel %s.", request.name))
             request.sudo()._close(Markup(_("Approval request %s was cancelled.")) % request._link())
         return True

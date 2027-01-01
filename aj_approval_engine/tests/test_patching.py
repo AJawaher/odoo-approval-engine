@@ -5,7 +5,7 @@ from odoo.tests import tagged
 
 from .common import ApprovalEngineCase
 
-LOGGER = "odoo.addons.approval_engine.models.approval_rule"
+LOGGER = "odoo.addons.aj_approval_engine.models.approval_rule"
 
 
 @tagged("post_install", "-at_install")

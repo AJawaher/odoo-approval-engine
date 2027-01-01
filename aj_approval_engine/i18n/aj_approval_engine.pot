@@ -1,0 +1,997 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* aj_approval_engine
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-31 18:50+0000\n"
+"PO-Revision-Date: 2026-12-31 18:50+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_rule.py:0
+msgid ""
+"%(document)s is still waiting for approval (%(request)s, level: %(level)s)."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "%(document)s needs approval, but level '%(level)s' of rule '%(rule)s' has no available approver (an active internal user of the document's company, other than you). Ask an administrator to update the rule."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_rule.py:0
+msgid ""
+"%(document)s needs approval: request %(request)s was sent to %(approvers)s."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "%(request)s is fully approved."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid ""
+"%(request)s no longer matches the document, which changed since it was "
+"requested: a new approval is needed."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid ""
+"%(request)s was cancelled: the document went through without needing this "
+"approval."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "%(request)s was rejected by %(user)s: %(reason)s"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "%(user)s approved level '%(level)s'."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "%(user)s approved level '%(level)s'; waiting for the other approvers."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_rule.py:0
+msgid ""
+"'%(method)s' cannot be guarded. Choose a public button method, such as "
+"action_confirm."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "<b>Journal Entry / Invoice</b>: <code>action_post</code>"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "<b>Purchase Order</b>: <code>button_confirm</code>"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "<b>Sales Order</b>: <code>action_confirm</code>"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "<b>Transfer</b>: <code>button_validate</code>"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+msgid "<span class=\"o_stat_text\">Document</span>"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+msgid "<strong>Rejection Reason: </strong>"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_level__user_field_id
+msgid ""
+"A field of the document that holds a user, for example the salesperson."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_needaction
+msgid "Action Needed"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__active
+msgid "Active"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_ids
+msgid "Activities"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_state
+msgid "Activity State"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:res.groups,name:aj_approval_engine.group_approval_manager
+msgid "Administrator"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.actions.act_window,name:aj_approval_engine.action_approval_request_all
+#: model:ir.ui.menu,name:aj_approval_engine.menu_approval_all
+msgid "All Requests"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_level__approval_mode__all
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request_line__approval_mode__all
+msgid "All approvers"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__allow_self_approval
+msgid "Allow Self Approval"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_rule__allow_self_approval
+msgid ""
+"Allow the requester to approve their own request when they are also an "
+"approver."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_level__approval_mode__any
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request_line__approval_mode__any
+msgid "Any approver"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_level__approval_mode
+msgid ""
+"Any approver: the first approval validates the level. All approvers: every "
+"approver of the level must approve."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__domain
+msgid "Applies To"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.ui.menu,name:aj_approval_engine.menu_approval_engine_root
+#: model:res.groups.privilege,name:aj_approval_engine.res_groups_privilege_approval_engine
+msgid "Approval Flows"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model,name:aj_approval_engine.model_approval_engine_level
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "Approval Level"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__level_ids
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "Approval Levels"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__approval_mode
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__approval_mode
+msgid "Approval Mode"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model,name:aj_approval_engine.model_approval_engine_request
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+msgid "Approval Request"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model,name:aj_approval_engine.model_approval_engine_request_line
+msgid "Approval Request Level"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_list
+msgid "Approval Requests"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model,name:aj_approval_engine.model_approval_engine_rule
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "Approval Rule"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.actions.act_window,name:aj_approval_engine.action_approval_rule
+#: model:ir.ui.menu,name:aj_approval_engine.menu_approval_rules
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_list
+msgid "Approval Rules"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "Approval request %s was cancelled."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "Approval requested: %(request)s (%(rule)s)."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_rule.py:0
+msgid "Approval required"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+msgid "Approve"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "Approve %(document)s (%(level)s)"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request__state__approved
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request_line__state__approved
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_search
+msgid "Approved"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__approved_by_ids
+msgid "Approved By"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid ""
+"Approved, but running the button automatically failed: %(error)s. The "
+"requester can click the button again."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid ""
+"Approved, but the document changed in the meantime and needs a new approval."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid ""
+"Approved. The button opens a dialog that needs an answer: the requester can "
+"finish it from the document."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__approver_type
+msgid "Approver Type"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__approver_ids
+msgid "Approvers"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_search
+msgid "Archived"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_attachment_count
+msgid "Attachment Count"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__can_review
+msgid "Can Review"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+msgid "Cancel Request"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+msgid "Cancel this approval request?"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request__state__cancelled
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request_line__state__cancelled
+msgid "Cancelled"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.actions.act_window,help:aj_approval_engine.action_approval_rule
+msgid ""
+"Choose a document type and the button that needs approval, then define who "
+"approves, level by level."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__comment
+msgid "Comment"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "Common buttons:"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__company_id
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__company_id
+msgid "Company"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "Condition"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.ui.menu,name:aj_approval_engine.menu_approval_config
+msgid "Configuration"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.actions.act_window,help:aj_approval_engine.action_approval_rule
+msgid "Create your first approval rule"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__create_uid
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_reject_wizard__create_uid
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__create_uid
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__create_uid
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__create_date
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_reject_wizard__create_date
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__create_date
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__create_date
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__current_approver_ids
+msgid "Current Approvers"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__current_line_id
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_list
+msgid "Current Level"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__decided_by
+msgid "Decided By"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__date_done
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__decision_date
+msgid "Decision Date"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_reject_wizard_view_form
+msgid "Discard"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__display_name
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_reject_wizard__display_name
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__display_name
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__display_name
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__res_name
+msgid "Document"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__res_id
+msgid "Document ID"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__res_model
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__model_id
+msgid "Document Model"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__executed
+msgid "Executed"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_follower_ids
+msgid "Followers"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__group_id
+msgid "Group"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__method_name
+msgid "Guarded Button"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__has_message
+msgid "Has Message"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__id
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_reject_wizard__id
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__id
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__id
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__id
+msgid "ID"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_exception_icon
+msgid "Icon"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_is_follower
+msgid "Is Follower"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__is_requester
+msgid "Is Requester"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__write_uid
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_reject_wizard__write_uid
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__write_uid
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__write_uid
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__write_date
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_reject_wizard__write_date
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__write_date
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__write_date
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_rule__company_id
+msgid "Leave empty to apply the rule to every company."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__name
+msgid "Level"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_level.py:0
+msgid "Level '%s': select a group."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_level.py:0
+msgid "Level '%s': select a user field of the document model."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_level.py:0
+msgid "Level '%s': select at least one user."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__level_name
+msgid "Level Name When Requested"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__level_id
+msgid "Level Template"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__line_ids
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_list
+msgid "Levels"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_level__approver_type__group
+msgid "Members of a group"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_has_error
+msgid "Message Delivery error"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_ids
+msgid "Messages"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_search
+msgid "Model"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__model_name
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__model_name
+msgid "Model Name"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.actions.act_window,name:aj_approval_engine.action_approval_request_mine
+#: model:ir.ui.menu,name:aj_approval_engine.menu_approval_mine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_search
+msgid "My Requests"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__name
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__name
+msgid "Name"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_summary
+msgid "Next Activity Summary"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_type_id
+msgid "Next Activity Type"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.actions.act_window,help:aj_approval_engine.action_approval_request_mine
+msgid "No approval request yet"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.actions.act_window,help:aj_approval_engine.action_approval_request_to_approve
+msgid "Nothing to approve"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__message_has_error_counter
+msgid "Number of errors"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_rule__domain
+msgid "Only documents matching this filter need approval."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "Only pending requests can be cancelled."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "Only the requester or an approval manager can cancel %s."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "Options"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_search
+msgid "Pending"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_reject_wizard__reason
+msgid "Reason"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__name
+msgid "Reference"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_reject_wizard_view_form
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+msgid "Reject"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "Reject %s"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model,name:aj_approval_engine.model_approval_engine_reject_wizard
+msgid "Reject an Approval Request"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request__state__rejected
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request_line__state__rejected
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_search
+msgid "Rejected"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__reject_reason
+msgid "Rejection Reason"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_reject_wizard__request_id
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__request_id
+msgid "Request"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "Request %s is not waiting for approval."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__request_count
+msgid "Request Count"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__requested_by
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_search
+msgid "Requested By"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_form
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_list
+msgid "Requested On"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__request_ids
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "Requests"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.actions.act_window,help:aj_approval_engine.action_approval_request_to_approve
+msgid "Requests waiting for your decision appear here, and as activities."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__domain
+msgid "Required When"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__activity_user_id
+msgid "Responsible User"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__rule_id
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__rule_id
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_search
+msgid "Rule"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_rule.py:0
+msgid ""
+"Rules that already have approval requests cannot be deleted: archive them "
+"instead."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__auto_execute
+msgid "Run the Button After Approval"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__sequence
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__sequence
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_rule__sequence
+msgid "Sequence"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_level__approver_type__users
+msgid "Specific users"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request__state
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_request_line__state
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_search
+msgid "Status"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_rule__method_name
+msgid ""
+"Technical name of the button method that needs approval, for example "
+"action_confirm (sales order), button_confirm (purchase order) or action_post"
+" (invoice). Enable developer mode and hover a button to see it."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_level.py:0
+msgid "The condition of level '%(level)s' is not valid: %(error)s"
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_rule.py:0
+msgid "The filter of rule '%(rule)s' is not valid: %(error)s"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__executed
+msgid ""
+"The guarded button was run after this approval. An approval is valid for one"
+" run."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_rule.py:0
+msgid "The model %(model)s cannot be guarded."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_rule.py:0
+msgid "The model %(model)s has no method named '%(method)s'."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.constraint,message:aj_approval_engine.constraint_approval_engine_request_one_open_request
+msgid "This document already has a pending approval request for this rule."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_level__domain
+msgid ""
+"This level is only required for documents matching this filter, for example "
+"an amount above a threshold."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.actions.act_window,name:aj_approval_engine.action_approval_request_to_approve
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request__state__pending
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request_line__state__pending
+#: model:ir.ui.menu,name:aj_approval_engine.menu_approval_to_approve
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_request_view_search
+msgid "To Approve"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__user_field_id
+msgid "User Field"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_level__approver_type__field
+msgid "User on the document"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,field_description:aj_approval_engine.field_approval_engine_level__user_ids
+msgid "Users"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields.selection,name:aj_approval_engine.selection__approval_engine_request_line__state__waiting
+msgid "Waiting"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "What needs approval"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.actions.act_window,help:aj_approval_engine.action_approval_request_mine
+msgid "When a button you click needs approval, the request appears here."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model:ir.model.fields,help:aj_approval_engine.field_approval_engine_rule__auto_execute
+msgid ""
+"When the last level approves, run the button automatically on behalf of the "
+"requester. Otherwise the requester clicks it again."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_reject_wizard_view_form
+msgid "Why is this request rejected? The requester will see this message."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "You already approved level '%s'."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "You are not an approver of level '%(level)s' of request %(request)s."
+msgstr ""
+
+#. module: aj_approval_engine
+#. odoo-python
+#: code:addons/aj_approval_engine/models/approval_request.py:0
+msgid "You cannot approve your own request %s."
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "e.g. Large sales orders"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "e.g. Sales manager"
+msgstr ""
+
+#. module: aj_approval_engine
+#: model_terms:ir.ui.view,arch_db:aj_approval_engine.approval_rule_view_form
+msgid "e.g. action_confirm"
+msgstr ""

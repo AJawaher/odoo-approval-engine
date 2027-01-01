@@ -84,7 +84,7 @@ class TestApprovalUiActions(ApprovalEngineCase):
         self._archive(self.company)
         request = self._request()
         Request = self.env["approval.engine.request"]
-        arch = etree.fromstring(self.env.ref("approval_engine.approval_request_view_search").arch)
+        arch = etree.fromstring(self.env.ref("aj_approval_engine.approval_request_view_search").arch)
         filters = {node.get("name"): node.get("domain") for node in arch.iter("filter")}
 
         def listed(user, name="to_approve"):
@@ -104,8 +104,8 @@ class TestApprovalUiActions(ApprovalEngineCase):
                 views = self.env[model].with_user(self.approver1).get_views(
                     [(False, "list"), (False, "form"), (False, "search")])
                 self.assertEqual(set(views["views"]), {"list", "form", "search"})
-        for xmlid in ("approval_engine.action_approval_request_to_approve",
-                      "approval_engine.action_approval_request_mine"):
+        for xmlid in ("aj_approval_engine.action_approval_request_to_approve",
+                      "aj_approval_engine.action_approval_request_mine"):
             with self.subTest(action=xmlid):
                 action = self.env["ir.actions.act_window"].with_user(self.approver1)._for_xml_id(xmlid)
                 self.assertEqual(action["res_model"], "approval.engine.request")

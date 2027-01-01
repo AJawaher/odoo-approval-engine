@@ -19,7 +19,7 @@ class TestApprovalEngine(TransactionCase):
         cls.approver2 = new_test_user(cls.env, login="ae_approver2", groups="base.group_user")
         cls.outsider = new_test_user(cls.env, login="ae_outsider", groups="base.group_user")
         cls.manager = new_test_user(cls.env, login="ae_manager",
-                                    groups="base.group_user,approval_engine.group_approval_manager")
+                                    groups="base.group_user,aj_approval_engine.group_approval_manager")
         cls.partner_model = cls.env["ir.model"]._get("res.partner")
         cls.rule = cls.env["approval.engine.rule"].create({
             "name": "Archive companies",
@@ -129,7 +129,7 @@ class TestApprovalEngine(TransactionCase):
 
     def test_activity_summary_uses_the_approver_language(self):
         self.env["res.lang"]._activate_lang("fr_FR")
-        self.env["ir.module.module"]._load_module_terms(["approval_engine"], ["fr_FR"], overwrite=True)
+        self.env["ir.module.module"]._load_module_terms(["aj_approval_engine"], ["fr_FR"], overwrite=True)
         self.approver1.lang = "fr_FR"
         self._archive(self.company)
         summary = self._request().activity_ids.summary

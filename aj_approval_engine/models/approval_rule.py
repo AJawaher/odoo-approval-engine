@@ -369,7 +369,7 @@ class ApprovalRule(models.Model):
 
     def action_view_requests(self):
         self.ensure_one()
-        action = self.env["ir.actions.act_window"]._for_xml_id("approval_engine.action_approval_request_all")
+        action = self.env["ir.actions.act_window"]._for_xml_id("aj_approval_engine.action_approval_request_all")
         action["domain"] = [("rule_id", "=", self.id)]
         action["context"] = {}
         return action

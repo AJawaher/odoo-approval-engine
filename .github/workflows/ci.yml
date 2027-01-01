@@ -54,7 +54,7 @@ jobs:
         run: |
           python odoo/odoo-bin --addons-path=odoo/addons,odoo/odoo/addons,addons \
             --db_host=localhost --db_user=odoo --db_password=odoo -d ci \
-            -i approval_engine --test-enable --test-tags /approval_engine \
+            -i aj_approval_engine --test-enable --test-tags /aj_approval_engine \
             --stop-after-init --log-level=info 2>&1 | tee test.log
           grep -E "odoo.tests.result: 0 failed, 0 error" test.log
           ! grep -E "websocket-client module is not installed|Chrome executable not found" test.log
